@@ -24,10 +24,10 @@ jobs:
           swift --version
 
       - name: Checkout default branch
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
 
       - name: Checkout gh-pages branch
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
         with:
           ref: gh-pages
           path: ${{ env.GITHUB_PAGES_PATH }}
